@@ -13,7 +13,7 @@
 ---
 
 ## About Me
-Second Year Student pursuing B.Tech in Electrical Engineering, passionate for software development and exploring new frameworks.
+Second Year Student pursuing B.Tech in Electrical Engineering, passionate for software development, computer vision, Machine learning and exploring new frameworks.
 
 ---
 
