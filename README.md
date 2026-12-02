@@ -39,6 +39,10 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
       <img src="https://skillicons.dev/icons?i=js" width="50"><br>
       <b>JavaScript</b>
     </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=js" width="50"><br>
+      <b>TypeScript</b>
+    </td>
   </tr>
 </table>
 
