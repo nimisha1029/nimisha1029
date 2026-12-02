@@ -63,7 +63,7 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
       <img src="https://skillicons.dev/icons?i=opencv" width="50"><br>
       <b>OpenCV</b>
     </td>
-    <td align="center">
+    <!-- <td align="center">
       <img src="https://skillicons.dev/icons?i=numpy" width="50"><br>
       <b>Numpy</b>
     </td>
@@ -73,7 +73,7 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=Yolo26" width="50"><br>
-      <b>Yolo26</b>
+      <b>Yolo26</b> -->
     </td>
   </tr>
 </table>
