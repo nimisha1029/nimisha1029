@@ -116,7 +116,6 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
     height="180"
   />
 </p>
-
 ## Connect 
 
 <p align="center">
