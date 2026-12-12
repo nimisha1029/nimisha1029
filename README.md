@@ -117,7 +117,7 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
   />
 </p>
 
-##Connect 
+## Connect 
 
 <p align="center">
 
@@ -127,7 +127,7 @@ Second Year Student pursuing B.Tech in Electrical Engineering, passionate for so
 
 
 <a href="mailto:nimisha9002@gmail.com">
-  <img src="https://img.shields.io/badge/Email-singhalnimisha761@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-nimisha9002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
